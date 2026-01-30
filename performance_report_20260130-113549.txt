@@ -1,0 +1,14 @@
+YOLOv8 Performance Report
+========================
+
+Average FPS: 3.43
+
+Resource Usage:
+CPU Usage: 50.0%
+Memory Usage: 9.9/15.4 GB
+
+Model Configuration:
+Device: cpu
+Confidence Threshold: 0.5
+IoU Threshold: 0.5
+Max Detections: 100
